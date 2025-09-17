@@ -1,0 +1,9 @@
+Color Code
+
+#19183B
+#708993
+#A1C2BD
+#E7F2EF
+
+venv\Scripts\activate
+uvicorn app:app --host 0.0.0.0 --port 8000
